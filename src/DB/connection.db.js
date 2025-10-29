@@ -2,6 +2,7 @@ import mongoose from "mongoose";
 
 const connectDb = async () => {
   try {
+    console.log("DB_URI from env =>", process.env.DB_URI);
     console.log("Trying to connect to DB...🛠");
     const uri = process.env.DB_URI;
     const result = await mongoose.connect(uri, {
